@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <meta name="theme-color" content="#121212" />
-  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#121512" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f2f5f1" media="(prefers-color-scheme: light)" />
+  <meta name="color-scheme" content="dark light" />
   <meta name="description" content="PlayPocketはブラウザだけで動作するオフライン動画プレイリストプレイヤーです。動画は端末内のブラウザストレージに保存され、外部サーバーへは一切送信されません。" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -39,7 +40,7 @@
           <div class="brand">PlayPocket</div>
           <span class="badge">Web</span>
         </div>
-        <p class="brand-sub">動画はすべてこの端末に保存され、外部には送信されません</p>
+        <p class="brand-sub">動画とプレイリストはこの端末に保存されます</p>
 
         <div class="playlist-controls">
           <input id="newPlaylistName" placeholder="新しいプレイリスト名" aria-label="新しいプレイリスト名" maxlength="80" />
@@ -51,7 +52,7 @@
         <div class="file-controls" aria-label="ファイル操作">
           <input id="fileInput" type="file" accept="video/*" multiple />
           <label for="fileInput" class="btn file-label">ファイルを追加</label>
-          <div id="dropZone" class="drop-zone" aria-hidden="false">ここにドラッグ＆ドロップ</div>
+          <div id="dropZone" class="drop-zone" aria-hidden="false">ここに動画をドロップ</div>
 
           <div class="export-row">
             <button id="sharePlaylistBtn" class="btn share-button" type="button">プレイリストを共有</button>
@@ -75,7 +76,7 @@
 
     <main class="main" role="main">
       <header class="topbar" role="banner">
-        <div class="search">PlayPocket <span class="badge subtle">Web</span></div>
+        <div class="search">プレーヤー</div>
         <div class="modes" role="tablist" aria-label="再生モード">
           <button id="orderBtn" class="mode active" role="tab" aria-selected="true" type="button">追加順</button>
           <button id="shuffleBtn" class="mode" role="tab" aria-selected="false" type="button">シャッフル</button>
@@ -122,7 +123,8 @@
         </div>
 
         <div class="playlist-right" aria-label="トラックリスト">
-          <ul id="trackList" class="track-list" aria-label="トラック一覧"></ul>
+          <h2 class="track-heading">トラック</h2>
+        <ul id="trackList" class="track-list" aria-label="トラック一覧"></ul>
         </div>
       </section>
     </main>
@@ -132,7 +134,6 @@
     <div class="settings-card share-card" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
       <div class="settings-head">
         <div>
-          <p class="modal-eyebrow">SHARE PLAYLIST</p>
           <h2 id="shareTitle">プレイリストを共有</h2>
         </div>
         <button id="closeShareBtn" class="small-btn settings-close" type="button" aria-label="閉じる">×</button>
