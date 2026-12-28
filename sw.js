@@ -1,4 +1,4 @@
-const CACHE_NAME = 'playpocket-shell-v5';
+const CACHE_NAME = 'playpocket-shell-v6';
 
 const APP_SHELL = [
   './',
