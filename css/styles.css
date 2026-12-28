@@ -1391,6 +1391,11 @@ body.notfound-page {
   .share-primary {
     color: #f4f8f4;
   }
+
+  .notfound-actions .share-button:hover,
+  .share-primary:hover {
+    color: #f4f8f4;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
