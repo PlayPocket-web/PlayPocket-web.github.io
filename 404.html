@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <meta name="theme-color" content="#121212" />
-  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#121512" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f2f5f1" media="(prefers-color-scheme: light)" />
+  <meta name="color-scheme" content="dark light" />
   <meta name="robots" content="noindex" />
   <meta name="description" content="お探しのページが見つかりませんでした。PlayPocketはブラウザだけで動作するオフライン動画プレイリストプレイヤーです。" />
   <meta http-equiv="Content-Security-Policy" content="
@@ -32,12 +33,11 @@
 <body class="notfound-page">
   <main class="notfound-card" role="main">
     <img class="notfound-icon" src="icons/icon-192.png" alt="PlayPocket" width="64" height="64" />
-    <p class="notfound-eyebrow">PLAYPOCKET</p>
     <p class="notfound-code">404</p>
     <h1 class="notfound-title">ページが見つかりませんでした</h1>
     <p class="notfound-text">
       お探しのページは移動または削除されたか、URLが正しくない可能性があります。<br />
-      保存済みのプレイリストや動画はこの端末のブラウザ内に残っているため、失われていません。
+      この端末に保存された動画やプレイリストは、ページの移動によって削除されません。
     </p>
     <div class="notfound-actions">
       <a class="btn share-button" href="./">ホームに戻る</a>
